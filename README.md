@@ -1,5 +1,9 @@
 # pi-pr-session-title
 
+[![test](https://github.com/lepht/pi-pr-session-title/actions/workflows/test.yml/badge.svg)](https://github.com/lepht/pi-pr-session-title/actions/workflows/test.yml)
+[![npm](https://img.shields.io/npm/v/pi-pr-session-title)](https://www.npmjs.com/package/pi-pr-session-title)
+[![license](https://img.shields.io/npm/l/pi-pr-session-title)](./LICENSE)
+
 Session titles for PR reviews that say what the PR actually is.
 
 Ask your agent to review a pull request and the auto-generated session title is a paraphrase of your own prompt — `Review pull request 4271`. The title model only ever sees your first message, so it cannot know the subject. This extension looks the PR up with `gh` and names the session from the real title instead:
