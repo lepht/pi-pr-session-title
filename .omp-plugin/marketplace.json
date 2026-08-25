@@ -1,0 +1,30 @@
+{
+	"name": "pr-session-title",
+	"owner": {
+		"name": "lepht"
+	},
+	"metadata": {
+		"description": "PR-aware session titles for omp",
+		"version": "0.1.0"
+	},
+	"plugins": [
+		{
+			"name": "pr-session-title",
+			"description": "Names PR-review sessions after the pull request's real subject, resolved with gh.",
+			"source": {
+				"source": "github",
+				"repo": "lepht/pi-pr-session-title",
+				"ref": "main"
+			},
+			"version": "0.1.0",
+			"category": "productivity",
+			"keywords": ["github", "pull-request", "session-title"],
+			"homepage": "https://github.com/lepht/pi-pr-session-title",
+			"repository": "https://github.com/lepht/pi-pr-session-title",
+			"license": "MIT",
+			"author": {
+				"name": "lepht"
+			}
+		}
+	]
+}

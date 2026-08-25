@@ -1,0 +1,46 @@
+{
+	"name": "pi-pr-session-title",
+	"version": "0.1.0",
+	"description": "Names PR-review sessions after the pull request's real subject, so the session list and terminal tab read \"PR review 1234: <PR title>\".",
+	"keywords": [
+		"pi-package",
+		"pi",
+		"pi-coding-agent",
+		"oh-my-pi",
+		"omp",
+		"extension",
+		"github",
+		"pull-request",
+		"session-title"
+	],
+	"license": "MIT",
+	"author": "lepht (https://github.com/lepht)",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lepht/pi-pr-session-title.git"
+	},
+	"homepage": "https://github.com/lepht/pi-pr-session-title#readme",
+	"bugs": "https://github.com/lepht/pi-pr-session-title/issues",
+	"type": "module",
+	"files": ["extensions", "README.md", "LICENSE"],
+	"pi": {
+		"extensions": ["./extensions"]
+	},
+	"omp": {
+		"extensions": ["./extensions"]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "^0.84.3"
+	},
+	"peerDependenciesMeta": {
+		"@earendil-works/pi-coding-agent": {
+			"optional": true
+		}
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"test": "node --test 'test/**/*.test.ts'"
+	}
+}
